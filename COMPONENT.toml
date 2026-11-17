@@ -3,7 +3,7 @@ name = "SigmaOS-tools-bigquery"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "tools-bigquery component"
+description = "SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator"
 upstream = []
 
 [contract]
