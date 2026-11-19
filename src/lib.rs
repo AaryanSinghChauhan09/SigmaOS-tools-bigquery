@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 #![allow(non_snake_case)]
 //! BigQuery Query Planner & Cost Estimator for SigmaOS
 
@@ -89,5 +90,53 @@ mod tests {
         // Assert
         assert_eq!(plan.scanned_bytes, 160_000_000); // 16 * 10M
         assert!(plan.estimated_cost_usd > 0.0);
+    }
+}
+
+#[cfg(test)]
+mod bigquery_extra_tests {
+    use super::*;
+
+    #[test]
+    fn test_bigquery_empty_selection_cost_aaa() {
+        // Arrange
+        let table = BigQueryTable {
+            name: "logs".into(),
+            total_rows: 1_000,
+            columns: vec![ColumnMetadata { name: "msg".into(), bytes_per_row: 50 }],
+        };
+        let planner = BigQueryPlanner::new();
+        // Act
+        let plan = planner.plan_select(&table, &[]);
+        // Assert
+        assert_eq!(plan.scanned_bytes, 0);
+        assert_eq!(plan.estimated_cost_usd, 0.0);
+    }
+
+    #[test]
+    fn test_bigquery_single_column_scan_aaa() {
+        // Arrange
+        let table = BigQueryTable {
+            name: "metrics".into(),
+            total_rows: 500,
+            columns: vec![
+                ColumnMetadata { name: "val".into(), bytes_per_row: 8 },
+                ColumnMetadata { name: "tag".into(), bytes_per_row: 16 },
+            ],
+        };
+        let planner = BigQueryPlanner::new();
+        // Act
+        let plan = planner.plan_select(&table, &["val"]);
+        // Assert
+        assert_eq!(plan.scanned_bytes, 4000);
+        assert!(plan.estimated_cost_usd >= 0.0);
+    }
+
+    #[test]
+    fn test_bigquery_planner_default_cost_aaa() {
+        // Arrange & Act
+        let planner = BigQueryPlanner::default();
+        // Assert
+        assert_eq!(planner.cost_per_tb_usd, 6.25);
     }
 }
