@@ -103,7 +103,10 @@ mod bigquery_extra_tests {
         let table = BigQueryTable {
             name: "logs".into(),
             total_rows: 1_000,
-            columns: vec![ColumnMetadata { name: "msg".into(), bytes_per_row: 50 }],
+            columns: vec![ColumnMetadata {
+                name: "msg".into(),
+                bytes_per_row: 50,
+            }],
         };
         let planner = BigQueryPlanner::new();
         // Act
@@ -120,8 +123,14 @@ mod bigquery_extra_tests {
             name: "metrics".into(),
             total_rows: 500,
             columns: vec![
-                ColumnMetadata { name: "val".into(), bytes_per_row: 8 },
-                ColumnMetadata { name: "tag".into(), bytes_per_row: 16 },
+                ColumnMetadata {
+                    name: "val".into(),
+                    bytes_per_row: 8,
+                },
+                ColumnMetadata {
+                    name: "tag".into(),
+                    bytes_per_row: 16,
+                },
             ],
         };
         let planner = BigQueryPlanner::new();
