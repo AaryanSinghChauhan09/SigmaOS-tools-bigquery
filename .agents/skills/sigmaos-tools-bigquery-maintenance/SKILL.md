@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-bigquery-maintenance
-description: Maintain SigmaOS-tools-bigquery (system): SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator
+description: "Maintain SigmaOS-tools-bigquery (system): SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator"
 ---
 
 # SigmaOS-tools-bigquery Maintenance & Parity Skill
