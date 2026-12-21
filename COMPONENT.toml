@@ -7,7 +7,7 @@ description = "SigmaOS Tools BigQuery - Columnar SQL query planner and cost esti
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-bigquery"]
 depends_on = []
 
 [maturity]
