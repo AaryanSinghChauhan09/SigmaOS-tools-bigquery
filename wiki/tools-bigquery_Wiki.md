@@ -4,7 +4,7 @@ SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-bigquery`
 - **Maturity:** Implemented
 - **Language:** rust
 
