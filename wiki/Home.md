@@ -1,10 +1,10 @@
 # SigmaOS-tools-bigquery
 
-SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator
+Columnar SQL query planner and cost estimator
 
 ## Overview
 
-`SigmaOS-tools-bigquery` — SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator. It follows the fleet-wide
+`SigmaOS-tools-bigquery` — Columnar SQL query planner and cost estimator. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

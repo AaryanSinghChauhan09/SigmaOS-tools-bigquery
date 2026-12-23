@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-tools-bigquery` code, tests, manifest
 |-------|-------|
 | **Name** | `SigmaOS-tools-bigquery` |
 | **Kebab** | `tools-bigquery` |
-| **Description** | SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator |
+| **Description** | Columnar SQL query planner and cost estimator |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

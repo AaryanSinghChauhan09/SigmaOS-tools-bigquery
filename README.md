@@ -1,6 +1,6 @@
 # SigmaOS-tools-bigquery
 
-- **Description:** SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator
+- **Description:** Columnar SQL query planner and cost estimator
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~258 non-empty LOC
 - **Tests:** `tests/` present

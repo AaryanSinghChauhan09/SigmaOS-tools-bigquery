@@ -1,6 +1,6 @@
 # SigmaOS-tools-bigquery Component Wiki
 
-SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator
+Columnar SQL query planner and cost estimator
 
 ## Component contract
 
