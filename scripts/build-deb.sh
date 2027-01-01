@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Columnar SQL query planner and cost estimator
- Columnar SQL query planner and cost estimator
+ SigmaOS component: Columnar SQL query planner and cost estimator
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
