@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! SigmaOS-tools-bigquery — BigQuery columnar scan cost CLI.
 //!
 //! Commands:
