@@ -1,0 +1,1 @@
+**SigmaOS-tools-bigquery** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-bigquery) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-bigquery/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
