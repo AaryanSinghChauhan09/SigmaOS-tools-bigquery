@@ -1,6 +1,7 @@
 ## SigmaOS-tools-bigquery
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-tools-bigquery — Development Plan
 - [tools-bigquery_Wiki](tools-bigquery_Wiki.md) — SigmaOS-tools-bigquery Component Wiki
 
 ## Fleet
